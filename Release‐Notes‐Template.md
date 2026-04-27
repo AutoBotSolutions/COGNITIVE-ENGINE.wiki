@@ -1,4 +1,3 @@
-# Release Notes Template
 
 Use this template for documenting Cognitive Engine releases.
 
