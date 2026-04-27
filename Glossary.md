@@ -1,5 +1,3 @@
-# Glossary
-
 Definitions of terms used throughout the Cognitive Engine documentation.
 
 ## A
