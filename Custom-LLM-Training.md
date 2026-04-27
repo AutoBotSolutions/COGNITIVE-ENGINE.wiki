@@ -1,5 +1,3 @@
-# Custom LLM Training Guide
-
 This guide covers training a custom LLM for the Cognitive Engine.
 
 ## Overview
