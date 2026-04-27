@@ -1,5 +1,3 @@
-# User Guide
-
 This guide helps users effectively use the Cognitive Engine for various tasks.
 
 ## Table of Contents
