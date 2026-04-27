@@ -1,6 +1,8 @@
+# Glossary
+
 Definitions of terms used throughout the Cognitive Engine documentation.
 
-##
+## A
 
 **Agent**
 An autonomous system that can accept goals, create plans, execute actions using tools, observe results, and learn from experience. The agent follows a Think → Plan → Act → Observe → Reflect loop.
