@@ -1,5 +1,3 @@
-# Cognitive Engine Website
-
 GitHub Pages website for the Cognitive Engine project with a sci-fi theme.
 
 ## Structure
