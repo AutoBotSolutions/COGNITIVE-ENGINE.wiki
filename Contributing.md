@@ -1,5 +1,3 @@
-# Contributing to Cognitive Engine
-
 Thank you for your interest in contributing to the Cognitive Engine! This document outlines the guidelines and requirements for contributing to the project.
 
 ## Contributor License Agreement (CLA)
