@@ -1,5 +1,3 @@
-# Cognitive Engine Architecture
-
 This document describes the overall architecture of the Cognitive Engine system.
 
 ## High-Level Architecture
